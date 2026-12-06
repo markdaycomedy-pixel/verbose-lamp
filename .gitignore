@@ -1,0 +1,5 @@
+# rendered video, embedded-photo page and personal/reference images stay local (public repo)
+irn-bru/out/
+irn-bru/assets/
+irn-bru/irn-bru.html
+__pycache__/
